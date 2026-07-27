@@ -1,0 +1,77 @@
+{
+  "appName": {
+    "message": "GIF Gatekeeper"
+  },
+  "appDescription": {
+    "message": "Take healthier browsing breaks with a full-screen GIF of your choice."
+  },
+  "usageLimitLabel": {
+    "message": "Minutes before the break screen appears"
+  },
+  "breakTimeLabel": {
+    "message": "Break time (minutes)"
+  },
+  "targetSNSLabel": {
+    "message": "Target sites"
+  },
+  "catEnabledLabel": {
+    "message": "Show the break screen"
+  },
+  "saveButton": {
+    "message": "Save"
+  },
+  "savedMessage": {
+    "message": "Saved!"
+  },
+  "dismissButton": {
+    "message": "End break"
+  },
+  "customDomainsHint": {
+    "message": "One per line, or separated by commas. URLs are OK."
+  },
+  "customGifLabel": {
+    "message": "Custom break GIF"
+  },
+  "customGifChoose": {
+    "message": "Choose GIF from this device"
+  },
+  "customGifHint": {
+    "message": "Stored only in this browser. Maximum file size: 5 MB."
+  },
+  "customGifRemove": {
+    "message": "Remove custom GIF"
+  },
+  "customGifSaved": {
+    "message": "Custom GIF saved."
+  },
+  "customGifRemoved": {
+    "message": "Custom GIF removed."
+  },
+  "customGifTooLarge": {
+    "message": "This GIF is larger than 5 MB."
+  },
+  "customGifInvalid": {
+    "message": "Please choose a valid GIF file."
+  },
+  "customGifStoreError": {
+    "message": "The GIF could not be saved. Try a smaller file."
+  },
+  "breakOverlayTitle": {
+    "message": "Time for a break"
+  },
+  "breakOverlayBody": {
+    "message": "Choose a custom GIF from the extension popup."
+  },
+  "sourceCodeLink": {
+    "message": "Source code"
+  },
+  "officialSiteLink": {
+    "message": "Official site"
+  },
+  "desktopReleaseLink": {
+    "message": "🎉 Desktop app is here!"
+  },
+  "targetSitesHelpTitle": {
+    "message": "On sites with frequent page changes or reloads, tracking may reset more easily. We recommend using this on social media, video sites, or other services where you stay on the same site for a while."
+  }
+}

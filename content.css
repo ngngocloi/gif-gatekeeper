@@ -1,0 +1,97 @@
+#cat-gatekeeper-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  background: transparent !important;
+  z-index: 2147483647 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  pointer-events: auto !important;
+}
+
+#cat-gatekeeper-overlay.custom-gif-mode,
+#cat-gatekeeper-overlay.default-break-mode {
+  background: #111 !important;
+}
+
+#cat-gatekeeper-overlay .custom-gif {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  z-index: 1;
+  user-select: none;
+}
+
+#cat-gatekeeper-overlay.custom-gif-mode #cat-gatekeeper-countdown,
+#cat-gatekeeper-overlay.default-break-mode #cat-gatekeeper-countdown {
+  top: 24px;
+  left: 50%;
+  z-index: 2;
+  font-size: clamp(48px, 10vw, 120px);
+}
+
+#cat-gatekeeper-overlay .default-break-screen {
+  position: relative;
+  z-index: 1;
+  width: min(620px, calc(100vw - 48px));
+  padding: 56px 44px 44px;
+  border: 2px solid #ff6b35;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 107, 53, 0.22), transparent 35%),
+    linear-gradient(145deg, #242424, #111);
+  color: #fff;
+  font-family: sans-serif;
+  text-align: center;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+}
+
+#cat-gatekeeper-overlay .default-break-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 112px;
+  height: 76px;
+  margin-bottom: 28px;
+  border-radius: 18px;
+  background: #ff6b35;
+  color: #111;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  transform: rotate(-3deg);
+}
+
+#cat-gatekeeper-overlay .default-break-title {
+  font-size: clamp(34px, 6vw, 64px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+#cat-gatekeeper-overlay .default-break-body {
+  max-width: 480px;
+  margin: 18px auto 0;
+  color: #c8c8c8;
+  font-size: clamp(16px, 2.5vw, 22px);
+  line-height: 1.5;
+}
+
+#cat-gatekeeper-countdown {
+  position: absolute;
+  top: 0;
+  left: 23%;
+  transform: translateX(-50%);
+  font-size: 140px;
+  font-weight: bold;
+  color: white;
+  font-family: sans-serif;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  padding: 32px 42px;
+  line-height: 1;
+}

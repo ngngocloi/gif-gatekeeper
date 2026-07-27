@@ -1,0 +1,77 @@
+{
+  "appName": {
+    "message": "GIF Gatekeeper"
+  },
+  "appDescription": {
+    "message": "好きなGIFの全画面表示で、ブラウジング中の休憩をサポートします。"
+  },
+  "usageLimitLabel": {
+    "message": "休憩画面を表示するまでの時間（分）"
+  },
+  "breakTimeLabel": {
+    "message": "猫が居座る時間（分）"
+  },
+  "targetSNSLabel": {
+    "message": "対象サイト"
+  },
+  "catEnabledLabel": {
+    "message": "休憩画面を表示する"
+  },
+  "saveButton": {
+    "message": "保存"
+  },
+  "savedMessage": {
+    "message": "保存しました！"
+  },
+  "dismissButton": {
+    "message": "休憩を終了"
+  },
+  "customDomainsHint": {
+    "message": "1行に1つ、またはカンマ区切り。URLも使えます。"
+  },
+  "customGifLabel": {
+    "message": "休憩画面のカスタムGIF"
+  },
+  "customGifChoose": {
+    "message": "この端末からGIFを選択"
+  },
+  "customGifHint": {
+    "message": "このブラウザ内にのみ保存されます。最大ファイルサイズ：5 MB。"
+  },
+  "customGifRemove": {
+    "message": "カスタムGIFを削除"
+  },
+  "customGifSaved": {
+    "message": "カスタムGIFを保存しました。"
+  },
+  "customGifRemoved": {
+    "message": "カスタムGIFを削除しました。"
+  },
+  "customGifTooLarge": {
+    "message": "このGIFは5 MBを超えています。"
+  },
+  "customGifInvalid": {
+    "message": "有効なGIFファイルを選択してください。"
+  },
+  "customGifStoreError": {
+    "message": "GIFを保存できませんでした。より小さいファイルをお試しください。"
+  },
+  "breakOverlayTitle": {
+    "message": "休憩の時間です"
+  },
+  "breakOverlayBody": {
+    "message": "拡張機能のポップアップからカスタムGIFを選択できます。"
+  },
+  "sourceCodeLink": {
+    "message": "ソースコード"
+  },
+  "officialSiteLink": {
+    "message": "Official site"
+  },
+  "desktopReleaseLink": {
+    "message": "🎉デスクトップ版ができました！"
+  },
+  "targetSitesHelpTitle": {
+    "message": "ページ移動や読み込みが多いサイトでは計測がリセットされやすいため、SNSや動画サイトなど、同じサイト内で長く見続けるサービスでの利用をおすすめします。"
+  }
+}

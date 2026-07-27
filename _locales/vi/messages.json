@@ -1,0 +1,77 @@
+{
+  "appName": {
+    "message": "GIF Gatekeeper"
+  },
+  "appDescription": {
+    "message": "Nhắc bạn nghỉ khi duyệt web bằng GIF toàn màn hình do chính bạn lựa chọn."
+  },
+  "usageLimitLabel": {
+    "message": "Số phút trước khi màn hình nghỉ xuất hiện"
+  },
+  "breakTimeLabel": {
+    "message": "Thời gian nghỉ (phút)"
+  },
+  "targetSNSLabel": {
+    "message": "Trang web áp dụng"
+  },
+  "catEnabledLabel": {
+    "message": "Hiển thị màn hình nghỉ"
+  },
+  "saveButton": {
+    "message": "Lưu"
+  },
+  "savedMessage": {
+    "message": "Đã lưu!"
+  },
+  "dismissButton": {
+    "message": "Kết thúc nghỉ"
+  },
+  "customDomainsHint": {
+    "message": "Mỗi dòng một trang hoặc phân tách bằng dấu phẩy. Có thể nhập URL."
+  },
+  "customGifLabel": {
+    "message": "GIF tùy chỉnh cho màn hình nghỉ"
+  },
+  "customGifChoose": {
+    "message": "Chọn GIF từ máy này"
+  },
+  "customGifHint": {
+    "message": "Chỉ lưu trong trình duyệt này. Dung lượng tối đa: 5 MB."
+  },
+  "customGifRemove": {
+    "message": "Xóa GIF tùy chỉnh"
+  },
+  "customGifSaved": {
+    "message": "Đã lưu GIF tùy chỉnh."
+  },
+  "customGifRemoved": {
+    "message": "Đã xóa GIF tùy chỉnh."
+  },
+  "customGifTooLarge": {
+    "message": "GIF này lớn hơn 5 MB."
+  },
+  "customGifInvalid": {
+    "message": "Hãy chọn một file GIF hợp lệ."
+  },
+  "customGifStoreError": {
+    "message": "Không thể lưu GIF. Hãy thử một file nhỏ hơn."
+  },
+  "breakOverlayTitle": {
+    "message": "Đến giờ nghỉ rồi"
+  },
+  "breakOverlayBody": {
+    "message": "Bạn có thể chọn GIF tùy chỉnh trong cửa sổ của extension."
+  },
+  "sourceCodeLink": {
+    "message": "Mã nguồn"
+  },
+  "officialSiteLink": {
+    "message": "Trang chính thức"
+  },
+  "desktopReleaseLink": {
+    "message": "🎉 Đã có ứng dụng desktop!"
+  },
+  "targetSitesHelpTitle": {
+    "message": "Các trang chuyển hoặc tải lại thường xuyên có thể làm bộ đếm dễ bị đặt lại. Nên dùng cho mạng xã hội, trang video hoặc dịch vụ bạn thường ở lại trên cùng một trang trong thời gian dài."
+  }
+}
