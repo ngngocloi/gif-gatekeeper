@@ -4,8 +4,6 @@ GIF Gatekeeper is a Manifest V3 browser extension that helps you take breaks
 after spending too long on selected websites. When a break starts, it displays
 your own GIF full screen with a countdown.
 
-[Hướng dẫn cài đặt và sử dụng bằng tiếng Việt](docs/HUONG_DAN_CAI_DAT_VA_SU_DUNG.md)
-
 ## Features
 
 - Choose a GIF from your computer (up to 5 MB).
@@ -15,23 +13,10 @@ your own GIF full screen with a countdown.
 - English, Japanese, and Vietnamese interface.
 - Chrome and Firefox-compatible WebExtension structure.
 
-## Install locally
+## User guides
 
-### Chrome
-
-1. Open `chrome://extensions`.
-2. Enable **Developer mode**.
-3. Select **Load unpacked**.
-4. Choose this repository folder.
-
-### Firefox
-
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Select **Load Temporary Add-on**.
-3. Choose `manifest.json` from this repository.
-
-Open the extension popup, select **Choose GIF from this device**, and configure
-the sites where you want break reminders.
+- [English installation and user guide](docs/INSTALLATION_AND_USER_GUIDE.md)
+- [Hướng dẫn cài đặt và sử dụng bằng tiếng Việt](docs/HUONG_DAN_CAI_DAT_VA_SU_DUNG.md)
 
 ## Privacy
 

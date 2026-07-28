@@ -7,6 +7,10 @@ trên toàn màn hình kèm đồng hồ đếm ngược.
 GIF và các thiết lập chỉ được lưu trong trình duyệt trên máy của bạn, không được
 tải lên máy chủ.
 
+<p align="center">
+  <img src="images/popup-vi.png" width="364" alt="Giao diện thiết lập GIF Gatekeeper bằng tiếng Việt">
+</p>
+
 ## Mục lục
 
 - [Tải mã nguồn](#1-tải-mã-nguồn)
@@ -142,6 +146,8 @@ tải lại tab mục tiêu một lần.
 Màn hình nghỉ phải xuất hiện cùng đồng hồ đếm ngược. Nếu đã chọn GIF, GIF đó sẽ
 được hiển thị toàn màn hình; nếu chưa chọn, extension dùng màn hình nghỉ mặc
 định.
+
+![Màn hình nghỉ mặc định bằng tiếng Việt](images/break-screen-vi.png)
 
 Khi màn hình nghỉ xuất hiện, trang sẽ bị khóa cuộn và video đang phát sẽ tạm
 dừng. Bạn có thể chờ hết thời gian hoặc mở cửa sổ extension rồi nhấn
